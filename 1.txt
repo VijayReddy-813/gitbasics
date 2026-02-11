@@ -1,0 +1,10 @@
+
+@#@#@#python#@#@##
+
+
+
+print("hello world")
+
+
+print(:exam is fimr")
+
