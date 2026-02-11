@@ -8,3 +8,4 @@ print("hello world")
 
 print(:exam is fimr")
 
+print n number of commands
